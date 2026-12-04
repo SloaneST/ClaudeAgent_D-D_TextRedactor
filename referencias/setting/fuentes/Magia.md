@@ -8,9 +8,9 @@ tags:
 La magia forma parte de un **sistema de poderes** más amplio. Las capacidades que un individuo puede desarrollar en el mundo poseen distintos fundamentos, por lo que no toda hazaña extraordinaria implica necesariamente la manipulación de fuerzas arcanas.
 
 
-"Magia" es el termino utilizado para abarcar todas las prácticas y/o elementos que transformen espontáneamente la naturaleza mediante la influencia de fuerzas arcanas, indiferentemente del origen de dichas fuerzas o de los métodos utilizados.
+"Magia" es el término utilizado para abarcar todas las prácticas y/o elementos que transformen espontáneamente la naturaleza mediante la influencia de fuerzas arcanas, indiferentemente del origen de dichas fuerzas o de los métodos utilizados.
 
-Por norma general, el [[Maguscollegium de Velumbria]] suele definir como "Magia" o "Arcanismo" cualquier suceso que involucre la reproducción de sucesos naturales a través del maná. El entendimiento de ésta definición, sin embargo, puede variar dependiendo de la cultura y las tradiciones habituales de cada observador. Aquellos que poseen la capacidad para ejercer la magia, son denominados como _**"Arcanistas"**_.
+Por norma general, el [[Maguscollegium de Velumbria]] suele definir como "Magia" o "Arcanismo" cualquier suceso que involucre la reproducción de sucesos naturales a través del maná. El entendimiento de esta definición, sin embargo, puede variar dependiendo de la cultura y las tradiciones habituales de cada observador. Aquellos que poseen la capacidad para ejercer la magia, son denominados como _**"Arcanistas"**_.
 
 Debido a que el Maguscollegium contempla la magia con una mirada empírica y científica, ellos pueden llegar a negar con certeza la existencia de cualquier fenómeno considerado "Paranormal" por las personas comunes.
 
@@ -18,11 +18,11 @@ No obstante, creyentes devotos de una religión pueden llegar a considerar los h
 
 Lo mismo se repite con cada clase mágica, pero al final, toda la práctica de magia, indistinta de la clase, se puede considerar como _**"Convencer al universo de seguir tu voluntad"**_.
 
-Los magos mas ortodoxos creen que todo lo que la magia consigue es una reproducción acelerada de las leyes naturales; un atajo para causar un determinado "Efecto". Aquellos fenómenos que no poseen explicación lógica alguna son considerados como **Fenómeno Taumatúrgicamente Irreductible**, o "Arcanismo Absoluto" como nombre popular. 
+Los magos más ortodoxos creen que todo lo que la magia consigue es una reproducción acelerada de las leyes naturales; un atajo para causar un determinado "Efecto". Aquellos fenómenos que no poseen explicación lógica alguna son considerados como **Fenómeno Taumatúrgicamente Irreductible**, o "Arcanismo Absoluto" como nombre popular. 
 
-### Los principios Rickenbacker
+### Los principios Rikenbacker
 
-Dentro de la tradición mágica de Velumbria, se reconocen tres principios fundamentales presentes en cada ser: **Corpus, Genius y Animus**. Conocidos como los **Principios Rickenbacker**, reciben su nombre en honor a [[Fionna Rickenbacker|Fiona Rikenbacker]], quien desempeñó un papel fundamental en su establecimiento y en el desarrollo del conocimiento mágico de la región.
+Dentro de la tradición mágica de Velumbria, se reconocen tres principios fundamentales presentes en cada ser: **Corpus, Genius y Animus**. Conocidos como los **Principios Rikenbacker**, reciben su nombre en honor a [[Fionna Rickenbacker|Fiona Rikenbacker]], quien desempeñó un papel fundamental en su establecimiento y en el desarrollo del conocimiento mágico de la región.
 
 ##### **_Corpus:_**
 Corpus comprende el cuerpo y la manifestación material del ser. Se relaciona con su constitución, su energía vital y física, así como con la herencia y las características que conforman su naturaleza corporal.
@@ -35,7 +35,7 @@ Animus comprende la voluntad, el alma y la fuerza del espíritu.
 
 Cada uno de estos principios posee utilidad por separado; sin embargo, el acceso al **maná** ocurre cuando los tres convergen, se conectan y alcanzan un balance en un mismo punto.
 
-Los principios Rickenbacker son centrales para el desarrollo mágico de Velumbria. Otras regiones del mundo pueden poseer concepciones diferentes, así como tradiciones propias para comprender y ejercer la magia.
+Los principios Rikenbacker son centrales para el desarrollo mágico de Velumbria. Otras regiones del mundo pueden poseer concepciones diferentes, así como tradiciones propias para comprender y ejercer la magia.
 
 ### El maná y la autoridad arcana
 
@@ -75,7 +75,7 @@ Esta práctica guarda semejanza con la comunión de los druidas de Velumbria con
 
 ### El acceso subconsciente al maná
 
-El acceso al **maná** puede producirse de manera subconsciente. Un individuo puede alcanzar la convergencia de Corpus, Genius y Animus durante la ejecución de una técnica, aun cuando desconozca los principios Rickenbacker o no comprenda la explicación académica de su capacidad.
+El acceso al **maná** puede producirse de manera subconsciente. Un individuo puede alcanzar la convergencia de Corpus, Genius y Animus durante la ejecución de una técnica, aun cuando desconozca los principios Rikenbacker o no comprenda la explicación académica de su capacidad.
 
 Determinados golpes potenciados pueden explicarse de esta manera: el practicante accede subconscientemente al maná y, mediante su autoridad sobre las fuerzas arcanas, potencia el ataque con energía arcana. Este fundamento permite interpretar capacidades de combate que superan las limitaciones de un golpe ordinario, sin exigir que su ejecutante haya estudiado la magia como un mago.
 
@@ -84,7 +84,7 @@ El uso del ki y el acceso al maná deben distinguirse al explicar estas hazañas
 ### Fuentes de la magia por clase
 
 ##### **_Mago:_** 
-El mago es el arquetipo de un aracnista científico. A él no le basta realizar un hechizo, sino que busca entenderlo en profundidad. A través de palabras de poder, materiales que funcionan como puente con el mar arcano y gestos que conectan el ritual, un mago fuerza a la realidad a comprarse según dicha ecuación mágica. Los magos no necesitan creer en el destino o rendir culto a una entidad; todo lo que hagan viene de ellos, de su talento y su habilidad.
+El mago es el arquetipo de un arcanista científico. A él no le basta realizar un hechizo, sino que busca entenderlo en profundidad. A través de palabras de poder, materiales que funcionan como puente con el mar arcano y gestos que conectan el ritual, un mago fuerza a la realidad a comportarse según dicha ecuación mágica. Los magos no necesitan creer en el destino o rendir culto a una entidad; todo lo que hagan viene de ellos, de su talento y su habilidad.
 
 Sus estudios implican el uso del maná, por lo que su formación suele proporcionarle un conocimiento más desarrollado de él y una mayor facilidad de acceso.
 
@@ -92,16 +92,16 @@ Sus estudios implican el uso del maná, por lo que su formación suele proporcio
 A diferencia de los magos, los hechiceros son su propia fuente de poder. Su relación con el maná es instintiva; en lugar de ejecutar una ecuación como el mago, usan el poder en bruto de su linaje y su cuerpo como una base para explotar su poder. Sus poderes beben de la emoción y la pasión, ya que los hechiceros son la encarnación del poder procedente del espíritu.
 
 ##### **_Brujo:_** 
-El brujo, si bien puede coincidir con el mago en su búsqueda del conocimiento, tienden mas bien a centrarse en la amplitud del saber prohibido que en la profundidad en ello. Éstos arcanistas buscan el poder adquirido a través de un contrato; Establecen un pacto con una entidad superior a cambio de poder. En términos simples, establecen un conjuro como destino, y el patron se encarga de _"procesar la formula"._
+El brujo, si bien puede coincidir con el mago en su búsqueda del conocimiento, tiende más bien a centrarse en la amplitud del saber prohibido que en la profundidad en ello. Estos arcanistas buscan el poder adquirido a través de un contrato: establecen un pacto con una entidad superior a cambio de poder. En términos simples, establecen un conjuro como destino, y el patrón se encarga de _"procesar la fórmula"._
 
 ##### **_Clérigo:_**
-Un clérigo responde a los designios de un ser superior. Dependiendo de su origen, algunos pueden considerar a estos como "[[Singularidades mágicas#Santos|santos]]"; Son elegidos por su Dios para cargar con sus escrituras y promover su influencia. Cuando deben recurrir a la magia, éstos invocan los milagros que la deidad les confiere, desatando así su poder divino. Un clérigo ruega con su fe en busca de un milagro, en lugar de recurrir a las fórmulas propias del mago. El maná está presente en su práctica, aunque la bendición divina posee una influencia mayor sobre sus habilidades; la plegaria no supone la ausencia de Animus.
+Un clérigo responde a los designios de un ser superior. Dependiendo de su origen, algunos pueden considerar a estos como "[[Singularidades mágicas#Santos|santos]]"; son elegidos por su Dios para cargar con sus escrituras y promover su influencia. Cuando deben recurrir a la magia, éstos invocan los milagros que la deidad les confiere, desatando así su poder divino. Un clérigo ruega con su fe en busca de un milagro, en lugar de recurrir a las fórmulas propias del mago. El maná está presente en su práctica, aunque la bendición divina posee una influencia mayor sobre sus habilidades; la plegaria no supone la ausencia de Animus.
 
 ##### **_Bardo:_**
-El bardo es un caso particular. Su poder mágico proviene tanto de su voluntad, como de su fé, así como de su espíritu. Los bardos conmueven al universo mediante bailes y cantos, y éste _“Llora en respuesta,”_ brindándoles así el poder para reparar y destruir. Son arcanistas misteriosos cuyo origen es una enigma, más atada a la sensibilidad que a la razón.
+El bardo es un caso particular. Su poder mágico proviene tanto de su voluntad, como de su fe, así como de su espíritu. Los bardos conmueven al universo mediante bailes y cantos, y éste _“Llora en respuesta,”_ brindándoles así el poder para reparar y destruir. Son arcanistas misteriosos cuyo origen es un enigma, más atado a la sensibilidad que a la razón.
 
 ##### **_Druida:_**
-Los druidas son diferentes al promedio de las clases. Su poder no proviene de ellos mismos, sino de la naturaleza. Llaman el Gaia _«La voluntad sempiterna del universo»_ con sus conjuros, y utilizan el maná para influenciarlo. Los druidas son fuerzas de la naturaleza que comulgan con todos los aspectos del ciclo vital.
+Los druidas son diferentes al promedio de las clases. Su poder no proviene de ellos mismos, sino de la naturaleza. Llaman a Gaia _«La voluntad sempiterna del universo»_ con sus conjuros, y utilizan el maná para influenciarlo. Los druidas son fuerzas de la naturaleza que comulgan con todos los aspectos del ciclo vital.
 
 
 ### Gaia y la comunión druídica
@@ -125,9 +125,9 @@ Los métodos particulares pueden variar incluso entre integrantes de un mismo c�
 
 ### Fuentes de la magia en arcanistas de Segunda y Tercera categoría
 
-**Artífices, Paladines y Exploradores** son algunas de las clases que pueden portar magia sin advocar completamente su desarrollo en ello. Estas clases son denominadas como Arcanistas de Segunda Categoría (O Half Casters).
+**Artífices, Paladines y Exploradores** son algunas de las clases que pueden portar magia sin abocarse completamente a su desarrollo. Estas clases son denominadas como Arcanistas de Segunda Categoría (O Half Casters).
 
-A diferencia de las clases anteriores, los Half Casters son individuos cuyo poder mágico puede provenir de cualquiera de los orígenes anteriores, pero que por su desarrollo como clase y/o limitaciones tanto morales como mundanas, están restringidos a practicas determinadas. Esta falta de enfoque en las habilidades mágicas, sin embargo, suele ser recompensada por capacidades físicas o versatilidades propias.
+A diferencia de las clases anteriores, los Half Casters son individuos cuyo poder mágico puede provenir de cualquiera de los orígenes anteriores, pero que por su desarrollo como clase y/o limitaciones tanto morales como mundanas, están restringidos a prácticas determinadas. Esta falta de enfoque en las habilidades mágicas, sin embargo, suele ser recompensada por capacidades físicas o versatilidades propias.
 
 Con los Arcanistas de Tercera Categoría, el caso es similar, pero con restricciones aún mayores.
 

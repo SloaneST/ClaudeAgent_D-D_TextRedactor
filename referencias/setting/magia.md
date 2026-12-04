@@ -17,7 +17,7 @@
 | **Arcanista** | Toda persona capaz de ejercer magia. | Término general del mundo para los lanzadores de conjuros. |
 | **Maná** | La **autoridad** sobre las fuerzas arcanas. **No es una sustancia ni una energía cuantificable.** | Nunca lo describas como algo que se gasta, se agota, se almacena, se bebe o llena un recipiente. Se describe por su **fuerza e intensidad**, como una autoridad que se impone. |
 | **Fuerzas arcanas** | Aquello sobre lo que el maná ejerce autoridad. | Distingue siempre el maná, las fuerzas arcanas y el efecto que producen. |
-| **Principios Rickenbacker** | **Corpus** (cuerpo, constitución, energía vital, herencia), **Genius** (mente, concentración, visualización) y **Animus** (voluntad, alma, espíritu). Se accede al maná cuando los tres convergen y se equilibran. | Son propios de la **tradición de Velumbria**. Otras regiones pueden tener otras concepciones. |
+| **Principios Rikenbacker** | **Corpus** (cuerpo, constitución, energía vital, herencia), **Genius** (mente, concentración, visualización) y **Animus** (voluntad, alma, espíritu). Se accede al maná cuando los tres convergen y se equilibran. | Son propios de la **tradición de Velumbria**. Otras regiones pueden tener otras concepciones. |
 | **Percepción del maná** | Se percibe como una **presión atmosférica**. Si es lo bastante intenso, llega a ser visible. Los expertos pueden **ocultarlo**. | Recurso narrativo para describir conjuros potentes o lanzadores que se contienen. |
 | **Ki** | La energía vital del individuo, estudiada sobre todo por las tradiciones orientales. Es casi equivalente a Corpus. | **Ki no es maná.** Usar el ki no implica intervención arcana. |
 | **Enfoque** | El recurso de clase del monje en las reglas 2024. | En la mecánica escribe «enfoque»; en la narrativa, el monje accede (a menudo de forma subconsciente) a su **ki**. |
@@ -69,4 +69,4 @@ Cada círculo tiene sus propias formas de vincularse con Gaia, que pueden variar
 
 ## Notas enlazadas no incluidas
 
-La fuente enlaza a estas notas del vault, que no están copiadas aquí: *Maguscollegium de Velumbria*, *Fionna Rickenbacker*, *Singularidades mágicas* (sección *Santos*) y *La Sociedad de los Profetas*. Si un texto depende de ellas, no inventes detalles: anótalo.
+La fuente enlaza a estas notas del vault, que no están copiadas aquí: *Maguscollegium de Velumbria*, *Fiona Rikenbacker*, *Singularidades mágicas* (sección *Santos*) y *La Sociedad de los Profetas*. Si un texto depende de ellas, no inventes detalles: anótalo.
