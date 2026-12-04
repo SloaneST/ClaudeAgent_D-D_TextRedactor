@@ -83,5 +83,4 @@ El texto se entrega en Markdown con estas marcas, para que pueda maquetarse sin 
 
 ## Pendiente de definir (próximas consignas)
 
-- [ ] Reglas de equilibrio por rareza / nivel / VD.
 - [ ] Tratamiento del género gramatical y lenguaje inclusivo.
