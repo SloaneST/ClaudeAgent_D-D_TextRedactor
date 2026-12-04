@@ -1,5 +1,73 @@
 # Plantilla: PNJ / Criatura (bloque de estadísticas 2024)
 
+Hay dos variantes. Elige según el papel de la criatura (ver «Detalle narrativo» en la guía de estilo):
+
+- **A. PNJ principal:** un personaje con nombre y papel en la historia.
+- **B. Enemigo genérico:** un tipo de criatura o adversario intercambiable.
+
+Ambas terminan con el mismo bloque de estadísticas.
+
+## A. PNJ principal
+
+```markdown
+## Nombre del PNJ
+*Especie y ocupación o papel*
+
+> **Leer en voz alta.**
+> Cómo lo perciben los personajes la primera vez que lo ven (2-3 frases, con «ustedes»).
+
+### Descripción física
+Aspecto, vestimenta y rasgos distintivos.
+
+### Historia
+Origen y sucesos que lo llevaron a su situación actual (1-2 párrafos).
+
+### Interpretación
+- **Voz y gestos:** cómo habla y se mueve.
+- **Frases típicas:** «…», «…».
+- **Motivación:** qué quiere y qué teme.
+
+### Qué sabe
+- Información, rumores o pistas que puede dar a los personajes, y en qué condiciones.
+
+### Relaciones
+- **Aliados:** …
+- **Enemigos:** …
+- **Facción:** …
+
+### Ubicación y rutina
+Dónde se le encuentra y qué hace habitualmente.
+
+(Bloque de estadísticas)
+```
+
+## B. Enemigo genérico
+
+```markdown
+## Nombre de la criatura
+
+Descripción corta: qué es y cómo se comporta (2-4 frases).
+
+**Hábitat:** bosque, ruinas…
+
+(Bloque de estadísticas)
+
+### Tesoro
+**Lo que suele llevar:** monedas, equipo u objetos habituales.
+
+| d6 | Botín adicional |
+|---|---|
+| 1-3 | Nada |
+| 4-5 | … |
+| 6 | … |
+
+**Partes aprovechables:** componentes de la criatura, para qué sirven y su valor aproximado.
+```
+
+- Omite los apartados de tesoro que no tengan sentido para la criatura (un constructo no deja partes orgánicas; una bestia no lleva monedas).
+
+## Bloque de estadísticas
+
 ```markdown
 ### Nombre
 *Tamaño tipo (etiqueta), alineamiento*
@@ -33,5 +101,4 @@
 ## Notas
 
 - Omite las secciones vacías.
-- Para PNJ con peso narrativo, añade antes del bloque 1-2 párrafos de descripción: aspecto, personalidad, motivación y un gancho de aventura.
 - Revisa que CA, PG, daño por asalto y CD encajen con el VD indicado.

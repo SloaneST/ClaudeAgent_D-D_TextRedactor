@@ -22,9 +22,24 @@
 
 | Parte | Estilo |
 |---|---|
-| Descripción / ambientación | Evocadora, sensorial, breve (2-4 frases). |
+| Descripción / ambientación | Evocadora y sensorial. Extensión según el tipo de contenido (ver abajo). |
 | Reglas | Literales, en el orden en que se aplican, sin adornos. |
 | Texto para leer en voz alta | En segunda persona del plural con «ustedes» («Ante ustedes se abre…»), sensorial, sin decidir acciones ni sentimientos de los personajes. |
+
+## Detalle narrativo por tipo de contenido
+
+**Regla general.** Si la idea no trae detalles narrativos, invéntalos con mesura: solo lo necesario para que el texto funcione en mesa, coherente con la idea y con el setting (`referencias/setting/`). Indica en las notas todo lo que hayas inventado.
+
+| Tipo | Narrativa |
+|---|---|
+| Objeto mágico | Escala con la rareza. **Común y poco común:** 1-2 frases de aspecto. **Raro y muy raro:** aspecto y origen breve (2-4 frases). **Legendario y artefacto:** un párrafo con su historia. |
+| Hechizo | Siempre lleva narrativa (1-3 frases): cómo se ve, se oye o se siente al lanzarlo. Se escribe desde la **clase principal** del conjuro, según cómo hace magia esa clase en el setting. |
+| PNJ principal | Ficha narrativa completa, además del bloque de estadísticas (ver plantilla `criatura.md`). |
+| Enemigo genérico | Descripción corta, hábitat y tesoro, además del bloque de estadísticas. |
+
+**Clase principal de un hechizo.** Es la que indique el autor. Si no la indica, elige la clase más representativa del efecto y anótalo.
+
+**PNJ principal o enemigo genérico.** Lo indica el autor. Si no lo indica: un individuo con nombre propio y papel en la historia es PNJ principal; un tipo de criatura o un adversario intercambiable es enemigo genérico. Anota la elección.
 
 ## Énfasis y ortotipografía
 
@@ -51,7 +66,6 @@ El texto se entrega en Markdown con estas marcas, para que pueda maquetarse sin 
 
 ## Pendiente de definir (próximas consignas)
 
-- [ ] Nivel de detalle narrativo por tipo de contenido.
 - [ ] Ejemplos de referencia de tono.
 - [ ] Reglas de equilibrio por rareza / nivel / VD.
 - [ ] Tratamiento del género gramatical y lenguaje inclusivo.

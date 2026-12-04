@@ -4,11 +4,12 @@
 ### Nombre del objeto
 *Tipo de objeto (subtipo), rareza (requiere sintonización[ por un/a …])*
 
-Descripción narrativa: aspecto, origen o sensación al portarlo (2-4 frases).
+Descripción narrativa; su extensión depende de la rareza:
+común/poco común: 1-2 frases de aspecto · raro/muy raro: aspecto + origen (2-4 frases) · legendario/artefacto: un párrafo con su historia.
 
-**Nombre de la propiedad.** Regla redactada de forma literal.
+***Nombre de la propiedad.*** Regla redactada de forma literal.
 
-**Nombre de otra propiedad.** Si tiene usos limitados: «Esta propiedad no puede volver a usarse hasta el siguiente amanecer.»
+***Nombre de otra propiedad.*** Si tiene usos limitados: «Esta propiedad no puede volver a usarse hasta el siguiente amanecer.»
 ```
 
 ## Notas

@@ -18,6 +18,7 @@ referencias/guia-de-estilo.md      Voz, tono, convenciones y marcado semántico
 referencias/guia-estetica.md       Maquetación para PDF y materiales de mesa
 referencias/glosario.md            Terminología oficial 2024 en español
 referencias/plantillas/            Una plantilla por tipo de contenido
+referencias/setting/               Información del mundo de campaña (magia por clase…)
 ```
 
 Para ampliar el agente a un nuevo tipo de contenido, añade su plantilla en `referencias/plantillas/`.
