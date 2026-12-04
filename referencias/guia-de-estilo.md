@@ -9,6 +9,12 @@
 - Reglas dirigidas a quien juega: «tú». Texto dirigido al grupo: «ustedes».
 - Prefiere el léxico general a las variantes locales; evita palabras con connotaciones distintas según el país (p. ej., usa *tomar* o *agarrar* en lugar de *coger*).
 
+## Género gramatical
+
+- Para personas de género indeterminado, **prefiere las formas neutras cuando suenen naturales**: «cada criatura», «quien lo porte», «tu objetivo», «la persona que lanza el conjuro».
+- Si la alternativa neutra suena forzada o alarga la regla, usa el masculino genérico («los aventureros»). No uses desdoblamientos («los y las») ni formas con -e, -x o @.
+- **PNJ sin género indicado:** elige el que mejor encaje con la idea y anótalo para que el autor pueda cambiarlo.
+
 ## Voz y tono
 
 - Narrador **culto y seguro**: describe el mundo como algo real, sin dirigirse al lector desde fuera de la ficción.
@@ -81,6 +87,3 @@ El texto se entrega en Markdown con estas marcas, para que pueda maquetarse sin 
 - `***Nombre.***` al inicio del párrafo para cada rasgo o propiedad.
 - Recuadros como cita con título en negrita: `> **Leer en voz alta.**`, `> **Para el DM.**`, `> **Referencia.**`
 
-## Pendiente de definir (próximas consignas)
-
-- [ ] Tratamiento del género gramatical y lenguaje inclusivo.
