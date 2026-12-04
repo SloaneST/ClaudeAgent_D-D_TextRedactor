@@ -40,7 +40,7 @@ Usa marfil y carbón como base. Elige borgoña como acento general o rojo óxido
 
 ## Cifras y fórmulas
 
-- Expresa las distancias en pies (5 pies, 30 pies, 60 pies) y las distancias largas en millas, como en las reglas originales en inglés. Usa coma decimal cuando haya decimales.
+- Expresa las distancias en pies (5 pies, 30 pies, 60 pies) y las distancias largas en millas, como en las reglas originales en inglés. Los pesos van en kilos (0,5 kg, 25 kg). Usa coma decimal cuando haya decimales.
 - No partas entre líneas una cifra y su unidad («30 pies»), ni el promedio y la fórmula del daño («7 (2d6)»), ni una abreviatura y su valor («CA 15», «CD 13»). Usa espacios de no separación en la exportación.
 - Alinea a la derecha o al centro las columnas numéricas de las tablas y de la fila de características del bloque de estadísticas (puntuación, Mod, Salv).
 
