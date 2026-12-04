@@ -11,12 +11,27 @@
 
 ## Voz y tono
 
-- Narrador **culto, sobrio y seguro**: describe el mundo como algo real, sin guiños al lector ni humor fuera de lugar.
+- Narrador **culto y seguro**: describe el mundo como algo real, sin dirigirse al lector desde fuera de la ficción.
 - Las descripciones narrativas van en presente y en tercera persona.
 - Las reglas dirigidas a quien juega (objetos, conjuros, dotes, rasgos) se escriben en **segunda persona del singular con «tú»**, como en las ediciones oficiales en español: «Mientras lleves este anillo, tienes…».
 - Ten en cuenta que las ediciones oficiales en español usan «vosotros»; en este proyecto se sustituye siempre por «ustedes».
 - Frases claras. Se admite cierta riqueza léxica en la ambientación, nunca en las reglas.
 - Evita los superlativos vacíos ("increíblemente poderoso", "épico").
+
+## Registro
+
+El tono tiene una **base común** (la voz de arriba) y varía según el contenido. Elige el registro que mejor sirva a cada pieza; pueden combinarse:
+
+| Registro | Cuándo encaja | Rasgos |
+|---|---|---|
+| **Fantasía heroica clásica** | Efectos vistosos, objetos de aventurero, contenido de uso general. | Evocador, enérgico, accesible. |
+| **Fantasía oscura** | Nigromancia, pactos, maldiciones, criaturas aterradoras, consecuencias. | Inquietante, físico, con peso; la magia tiene un costo. |
+| **Erudito** | Magia de mago, teoría arcana, el Maguscollegium, objetos de estudio. | Preciso, analítico, con terminología propia del setting; voz de estudioso. |
+| **Mítico / solemne** | Milagros, artefactos, deidades, Gaia, lo antiguo. | Ritmo pausado, lenguaje de leyenda o escritura sagrada. |
+
+- Si el autor indica un registro, úsalo. Si no, elígelo según el tema del contenido y la **clase principal** (el tono de cada clase está en `setting/magia.md`), y anota cuál elegiste.
+- **Humor:** está permitido cuando la idea lo sugiere (un PNJ pintoresco, un objeto curioso, un conjuro con efecto cómico). Debe surgir desde dentro del mundo (apodos, costumbres, reacciones de los personajes), nunca como guiño al lector. Las reglas nunca llevan humor.
+- Los ejemplos de cada registro están en `ejemplos-de-tono.md`.
 
 ## Separación entre narrativa y reglas
 
@@ -52,7 +67,8 @@
 
 - Los términos de juego se escriben con mayúscula inicial cuando el glosario así lo indica (p. ej., *Ventaja*, *Acción adicional*).
 - Tiradas de salvación: «tirada de salvación de Sabiduría con CD 15».
-- Daño: «7 (2d6) de daño de fuego». Se indica primero el promedio y después la fórmula entre paréntesis.
+- Daño en bloques de estadísticas: «7 (2d6) de daño de fuego», con el promedio primero y la fórmula entre paréntesis.
+- Daño en conjuros, objetos, dotes y rasgos de clase: solo la fórmula, «2d6 de daño de fuego».
 - Distancias en metros con coma decimal: 1,5 m, 4,5 m, 9 m.
 - Duraciones: «durante 1 minuto», «hasta el final de tu siguiente turno».
 
@@ -66,6 +82,6 @@ El texto se entrega en Markdown con estas marcas, para que pueda maquetarse sin 
 
 ## Pendiente de definir (próximas consignas)
 
-- [ ] Ejemplos de referencia de tono.
+- [ ] Ejemplos de referencia de tono (en calibración: `ejemplos-de-tono.md`).
 - [ ] Reglas de equilibrio por rareza / nivel / VD.
 - [ ] Tratamiento del género gramatical y lenguaje inclusivo.
