@@ -69,7 +69,7 @@ El tono tiene una **base común** (la voz de arriba) y varía según el contenid
 - Tiradas de salvación: «tirada de salvación de Sabiduría con CD 15».
 - Daño en bloques de estadísticas: «7 (2d6) de daño de fuego», con el promedio primero y la fórmula entre paréntesis.
 - Daño en conjuros, objetos, dotes y rasgos de clase: solo la fórmula, «2d6 de daño de fuego».
-- Distancias en metros con coma decimal: 1,5 m, 4,5 m, 9 m.
+- Distancias en **pies**, como en las reglas originales en inglés: 5 pies (una casilla), 10 pies, 30 pies, 60 pies. Distancias largas en millas. Nunca conviertas a metros, aunque la fuente esté en metros.
 - Duraciones: «durante 1 minuto», «hasta el final de tu siguiente turno».
 
 ## Marcado semántico
@@ -82,6 +82,5 @@ El texto se entrega en Markdown con estas marcas, para que pueda maquetarse sin 
 
 ## Pendiente de definir (próximas consignas)
 
-- [ ] Ejemplos de referencia de tono (en calibración: `ejemplos-de-tono.md`).
 - [ ] Reglas de equilibrio por rareza / nivel / VD.
 - [ ] Tratamiento del género gramatical y lenguaje inclusivo.

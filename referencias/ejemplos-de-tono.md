@@ -1,7 +1,7 @@
 # Ejemplos de tono
 
-> **En calibración.** Estos ejemplos son borradores y el autor todavía no los ha aprobado.
-> Cuando se aprueben, servirán de referencia para cada registro.
+> **Ejemplos orientativos.** Muestran el sentido de cada registro, no un texto que haya que imitar.
+> El autor ajusta el tono caso por caso; sus correcciones sobre textos concretos tienen prioridad sobre estos ejemplos.
 
 Todos los ejemplos narran el mismo conjuro, con la misma mecánica y con el Mago como clase principal. Solo cambia el registro.
 
@@ -17,7 +17,7 @@ Todos los ejemplos narran el mismo conjuro, con la misma mecánica y con el Mago
 
 *[Narrativa según el registro]*
 
-Cada criatura de tu elección en una emanación de 3 m originada en ti hace una tirada de salvación de Fuerza. Si falla, recibe 3d6 de daño de fuerza y tiene el estado Derribado. Si tiene éxito, recibe la mitad del daño y no queda Derribada.
+Cada criatura de tu elección en una emanación de 10 pies originada en ti hace una tirada de salvación de Fuerza. Si falla, recibe 3d6 de daño de fuerza y tiene el estado Derribado. Si tiene éxito, recibe la mitad del daño y no queda Derribada.
 
 ***Usando un espacio de conjuro de nivel superior.*** El daño aumenta en 1d6 por cada nivel de espacio por encima de 2.
 

@@ -74,7 +74,7 @@ Descripción corta: qué es y cómo se comporta (2-4 frases).
 
 **CA** 15  **Iniciativa** +2 (12)
 **PG** 52 (8d8 + 16)
-**Velocidad** 9 m
+**Velocidad** 30 pies
 
 |     | Pun. | Mod | Salv |     | Pun. | Mod | Salv |     | Pun. | Mod | Salv |
 |-----|------|-----|------|-----|------|-----|------|-----|------|-----|------|
@@ -82,7 +82,7 @@ Descripción corta: qué es y cómo se comporta (2-4 frases).
 | Int | 10   | +0  | +0   | Sab | 12   | +1  | +1   | Car | 10   | +0  | +0   |
 
 **Habilidades** Percepción +3
-**Sentidos** visión en la oscuridad 18 m; Percepción pasiva 13
+**Sentidos** visión en la oscuridad 60 pies; Percepción pasiva 13
 **Idiomas** común
 **VD** 2 (PX 450; BC +2)
 
@@ -90,9 +90,9 @@ Descripción corta: qué es y cómo se comporta (2-4 frases).
 ***Nombre del rasgo.*** Descripción.
 
 #### Acciones
-***Nombre del ataque.*** *Tirada de ataque cuerpo a cuerpo:* +4, alcance 1,5 m. *Impacto:* 6 (1d8 + 2) de daño cortante.
+***Nombre del ataque.*** *Tirada de ataque cuerpo a cuerpo:* +4, alcance 5 pies. *Impacto:* 6 (1d8 + 2) de daño cortante.
 
-***Nombre de la acción con salvación.*** *Tirada de salvación de Destreza:* CD 12, cada criatura en un cono de 4,5 m. *Fallo:* 10 (3d6) de daño de fuego. *Éxito:* mitad del daño.
+***Nombre de la acción con salvación.*** *Tirada de salvación de Destreza:* CD 12, cada criatura en un cono de 15 pies. *Fallo:* 10 (3d6) de daño de fuego. *Éxito:* mitad del daño.
 
 #### Acciones adicionales
 #### Reacciones

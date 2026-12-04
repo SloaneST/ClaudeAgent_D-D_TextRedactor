@@ -5,7 +5,7 @@
 *Escuela de nivel N (Clase, Clase)*  ← para trucos: *Truco de escuela (Clase, Clase)*
 
 **Tiempo de lanzamiento:** Acción
-**Alcance:** 18 m
+**Alcance:** 60 pies
 **Componentes:** V, S, M (descripción del componente material)
 **Duración:** Concentración, hasta 1 minuto
 
