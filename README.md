@@ -1,6 +1,6 @@
 # D&D Redactor
 
-Subagente de Claude Code que toma ideas en bruto para *Dungeons & Dragons* 5e (edición 2024), como objetos mágicos, hechizos, PNJ, criaturas o dotes, y las redacta con la voz, el formato y el acabado de un suplemento profesional en español.
+Subagente de Claude Code que toma ideas en bruto para *Dungeons & Dragons* 5e (edición 2024), como objetos mágicos, hechizos, PNJ, criaturas, dotes, subclases, encuentros o entradas de ambientación, y las redacta con la voz, el formato y el acabado de un suplemento profesional en español.
 
 ## Uso
 
@@ -14,7 +14,8 @@ El agente devuelve el texto final y unas breves *notas del redactor*.
 
 ```
 .claude/agents/dnd-redactor.md     Definición e instrucciones del subagente
-referencias/guia-de-estilo.md      Voz, tono y convenciones de redacción
+referencias/guia-de-estilo.md      Voz, tono, convenciones y marcado semántico
+referencias/guia-estetica.md       Maquetación para PDF y materiales de mesa
 referencias/glosario.md            Terminología oficial 2024 en español
 referencias/plantillas/            Una plantilla por tipo de contenido
 ```
