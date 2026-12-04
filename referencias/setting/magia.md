@@ -69,4 +69,4 @@ Cada círculo tiene sus propias formas de vincularse con Gaia, que pueden variar
 
 ## Notas enlazadas no incluidas
 
-La fuente enlaza a estas notas del vault, que no están copiadas aquí: *Maguscollegium de Velumbria*, *Fiona Rikenbacker*, *Singularidades mágicas* (sección *Santos*) y *La Sociedad de los Profetas*. Si un texto depende de ellas, no inventes detalles: anótalo.
+La fuente enlaza a estas notas del vault, que no están copiadas aquí: *Maguscollegium de Velumbria*, *Fionna Rikenbacker*, *Singularidades mágicas* (sección *Santos*) y *La Sociedad de los Profetas*. Si un texto depende de ellas, no inventes detalles: anótalo.

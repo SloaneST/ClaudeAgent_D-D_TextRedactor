@@ -22,7 +22,7 @@ Los magos más ortodoxos creen que todo lo que la magia consigue es una reproduc
 
 ### Los principios Rikenbacker
 
-Dentro de la tradición mágica de Velumbria, se reconocen tres principios fundamentales presentes en cada ser: **Corpus, Genius y Animus**. Conocidos como los **Principios Rikenbacker**, reciben su nombre en honor a [[Fionna Rickenbacker|Fiona Rikenbacker]], quien desempeñó un papel fundamental en su establecimiento y en el desarrollo del conocimiento mágico de la región.
+Dentro de la tradición mágica de Velumbria, se reconocen tres principios fundamentales presentes en cada ser: **Corpus, Genius y Animus**. Conocidos como los **Principios Rikenbacker**, reciben su nombre en honor a [[Fionna Rickenbacker|Fionna Rikenbacker]], quien desempeñó un papel fundamental en su establecimiento y en el desarrollo del conocimiento mágico de la región.
 
 ##### **_Corpus:_**
 Corpus comprende el cuerpo y la manifestación material del ser. Se relaciona con su constitución, su energía vital y física, así como con la herencia y las características que conforman su naturaleza corporal.
